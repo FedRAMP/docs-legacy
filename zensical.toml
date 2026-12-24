@@ -47,8 +47,6 @@ nav = [
             { "Continuous Monitoring" = "playbook/agency/authorization/continuous-monitoring.md" },
         ] },
     ] },
-    { "--> go to Consolidated Rules for 2026" = "https://www.fedramp.gov/2026/" },
-    { "--> return to FedRAMP.gov" = "/" },
 ]
 extra_javascript = ["https://www.fedramp.gov/javascripts/dap.js"]    # Shim for Digital Analytics Program (DAP)
 copyright = "fedramp.gov"
@@ -81,7 +79,7 @@ note = "Thanks for your feedback!"
 
 [project.theme]
 custom_dir = "overrides"
-logo = "assets/secondary_logo.png"
+#logo = "assets/secondary_logo.png"
 favicon = "assets/favicon.svg"
 language = "en"
 features = [
