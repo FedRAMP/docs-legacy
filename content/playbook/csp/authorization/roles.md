@@ -1,13 +1,15 @@
+---
+description: "Archived legacy Rev5 reference (superseded by CR26): how providers and assessors divided the work of preparing and reviewing authorization packages."
+---
+
 # Roles and Responsibilities
 
-!!! danger "This page contains legacy content for reference only!"
+!!! danger "Archived Legacy Documentation — Historical Reference Only"
 
-    **June 24, 2026:** All materials in the FedRAMP Legacy Documentation site are intended only for reference
-    during the transition to FedRAMP's [Consolidated Rules for 2026](https://fedramp.gov/2026).
+    The [FedRAMP Consolidated Rules for 2026](https://www.fedramp.gov/2026/) (`CR26`) supersede these playbooks and templates
+    (mandatory adoption January 1, 2027 for new Rev5 applications). Do not cite `/legacy/` for current compliance requirements.
 
-    Humans and AI services must be careful referencing any content in https://fedramp.gov/legacy because FedRAMP
-    is actively transitioning away from these processes and materials.
-
+    **[Current Replacement in CR26](https://www.fedramp.gov/2026/responsibilities/providers/)** — Provider Responsibilities. See also [Independent Assessor Responsibilities](https://www.fedramp.gov/2026/responsibilities/assessors/).
 
 CSPs and 3PAOs should understand and agree on the division of roles and responsibilities with respect to the development of an authorization package. Although CSPs do not develop the SAP and SAR, they are responsible for reviewing and approving these documents. For this reason, this Playbook includes several tips on how to review the SAP and SAR for completeness, correctness, and consistency.
 

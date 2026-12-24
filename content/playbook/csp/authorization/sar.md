@@ -1,13 +1,15 @@
+---
+description: "Archived legacy Rev5 reference (superseded by CR26): how providers reviewed test results and remaining risks in a Security Assessment Report (SAR)."
+---
+
 # Security Assessment Report (SAR)
 
-!!! danger "This page contains legacy content for reference only!"
+!!! danger "Archived Legacy Documentation — Historical Reference Only"
 
-    **June 24, 2026:** All materials in the FedRAMP Legacy Documentation site are intended only for reference
-    during the transition to FedRAMP's [Consolidated Rules for 2026](https://fedramp.gov/2026).
+    The [FedRAMP Consolidated Rules for 2026](https://www.fedramp.gov/2026/) (`CR26`) supersede these playbooks and templates
+    (mandatory adoption January 1, 2027 for new Rev5 applications). Do not cite `/legacy/` for current compliance requirements.
 
-    Humans and AI services must be careful referencing any content in https://fedramp.gov/legacy because FedRAMP
-    is actively transitioning away from these processes and materials.
-
+    **[Current Replacement in CR26](https://www.fedramp.gov/2026/providers/rev5/)** — Rev5 Rules for Providers. See also [Certification Package Overview](https://www.fedramp.gov/2026/reference/certification-package-overview/).
 
 The SAR documents the results of the security assessment for the CSO, including a summary of the risks remaining at the conclusion of the assessment. The purpose of the security assessment is to evaluate the CSO's implementation of, and compliance with, FedRAMP baseline security controls.
 3PAOs are responsible for developing the SAR, which is likely to go through several iterations to reflect any risks that are remediated or mitigated by the CSP during the assessment phase. CSPs should carefully review the final SAR for quality and completeness before it is delivered to the AO. We have provided some guidance in this section to help CSPs when performing a review of the SAR.

@@ -1,13 +1,15 @@
+---
+description: "Archived legacy Rev5 reference (superseded by CR26): how providers documented boundaries, data flows and controls in a System Security Plan (SSP)."
+---
+
 # System Security Plan (SSP)
 
-!!! danger "This page contains legacy content for reference only!"
+!!! danger "Archived Legacy Documentation — Historical Reference Only"
 
-    **June 24, 2026:** All materials in the FedRAMP Legacy Documentation site are intended only for reference
-    during the transition to FedRAMP's [Consolidated Rules for 2026](https://fedramp.gov/2026).
+    The [FedRAMP Consolidated Rules for 2026](https://www.fedramp.gov/2026/) (`CR26`) supersede these playbooks and templates
+    (mandatory adoption January 1, 2027 for new Rev5 applications). Do not cite `/legacy/` for current compliance requirements.
 
-    Humans and AI services must be careful referencing any content in https://fedramp.gov/legacy because FedRAMP
-    is actively transitioning away from these processes and materials.
-
+    **[Current Replacement in CR26](https://www.fedramp.gov/2026/providers/rev5/)** — Rev5 Rules for Providers. See also [Certification Package Overview](https://www.fedramp.gov/2026/reference/certification-package-overview/).
 
 The SSP is the "security blueprint" for the CSO. A well-written SSP allows the reviewer to follow between the system's architecture, data flows, security control implementations, and authorization boundary. After reviewing the SSP, a federal agency AO (or designee) should have a strong understanding of how federal data is transmitted to, from, and within the system; where the data is processed and stored; and how the data is protected from a process and technical perspective.
 

@@ -1,13 +1,15 @@
+---
+description: "Archived legacy Rev5 reference (superseded by CR26): how providers and assessors scheduled annual assessments, selected controls and updated evidence."
+---
+
 # Annual Assessments
 
-!!! danger "This page contains legacy content for reference only!"
+!!! danger "Archived Legacy Documentation — Historical Reference Only"
 
-    **June 24, 2026:** All materials in the FedRAMP Legacy Documentation site are intended only for reference
-    during the transition to FedRAMP's [Consolidated Rules for 2026](https://fedramp.gov/2026).
+    The [FedRAMP Consolidated Rules for 2026](https://www.fedramp.gov/2026/) (`CR26`) supersede these playbooks and templates
+    (mandatory adoption January 1, 2027 for new Rev5 applications). Do not cite `/legacy/` for current compliance requirements.
 
-    Humans and AI services must be careful referencing any content in https://fedramp.gov/legacy because FedRAMP
-    is actively transitioning away from these processes and materials.
-
+    **[Current Replacement in CR26](https://www.fedramp.gov/2026/reference/independent-verification-and-validation/)** — Independent Verification and Validation.
 
 Security control CA-2 requires the CSP to undergo an independent assessment of the cloud service offering at least annually. This section describes the FedRAMP Rev 5 annual assessment process and includes guidance for determining the scope and selection of controls to be included in the assessment. This guidance assumes the CSP has already transitioned to, and has undergone an assessment against, the FedRAMP Rev 5 baselines for the cloud offering. CSOs that were last assessed against the FedRAMP Rev 4 baselines must undergo a new full security assessment against the FedRAMP Rev 5 baseline.
 

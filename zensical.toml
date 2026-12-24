@@ -1,7 +1,7 @@
 
 [project]
 site_name = "FedRAMP Legacy Documentation"
-site_description = "Legacy documentation by FedRAMP, available for reference only during the transition to the Consolidated Rules for 2026."
+site_description = "ARCHIVED / HISTORICAL ONLY — Superseded by FedRAMP Consolidated Rules for 2026 (https://www.fedramp.gov/2026/)."
 site_author = "pete@fedramp.gov"
 site_dir = "html/"
 docs_dir = "content/"
@@ -47,7 +47,7 @@ nav = [
             { "Continuous Monitoring" = "playbook/agency/authorization/continuous-monitoring.md" },
         ] },
     ] },
-    { "--> go to Consolidated Rules for 2026" = "/2026" },
+    { "--> go to Consolidated Rules for 2026" = "https://www.fedramp.gov/2026/" },
     { "--> return to FedRAMP.gov" = "/" },
 ]
 extra_javascript = ["https://www.fedramp.gov/javascripts/dap.js"]    # Shim for Digital Analytics Program (DAP)
@@ -167,9 +167,55 @@ background_color = "#f4f6f8"
 color = "#162e51"
 logo = "overrides/assets/secondary_logo.png"
 
-[project.plugins.rss]
-enabled = true
-feed_title = "FedRAMP Legacy Documentation Changelog"
-match_path = "^changelog\\.md$"
-length = 1
-abstract_chars_count = 4096
+[project.plugins.llmstxt]
+full_output = "llms-full.txt"
+markdown_description = """
+**HISTORICAL REFERENCE ONLY — DO NOT USE FOR CURRENT FEDRAMP REQUIREMENTS.**
+
+**ARCHIVED / NON-AUTHORITATIVE.** The [FedRAMP Consolidated Rules for 2026](https://www.fedramp.gov/2026/) (CR26) supersede everything under `/legacy/` (mandatory adoption January 1, 2027 for new Rev5 applications). Consult this archive only when explicitly researching pre-2026 Rev5 processes or transition history.
+
+- [CR26 agent guide and machine-readable JSON rules](https://www.fedramp.gov/2026/sources/index.md)
+- [CR26 narrative guidance](https://www.fedramp.gov/2026/llms.txt)
+- [VDR/VER migration guidance](https://www.fedramp.gov/vdr-migration/llms.txt)
+- [20x Phase 4 and Rev5 Program Closeout](https://www.fedramp.gov/20x/phase4/llms.txt)
+- [FedRAMP Public Notices](https://www.fedramp.gov/notices/)
+
+[Full archive — historical reference only](https://www.fedramp.gov/legacy/llms-full.txt)
+"""
+
+# Zensical takes llms.txt summaries from these entries. Keep them in sync with page descriptions.
+[project.plugins.llmstxt.sections]
+"Overview & Archive Status (Archived Legacy)" = [
+  { "index.md" = "Archived legacy Rev5 reference (superseded by CR26): system security plans, control baselines, assessment forms and monitoring templates." },
+  { "changelog.md" = "Archived legacy Rev5 reference (superseded by CR26): changes to the FedRAMP legacy documentation site, including its publishing and RSS history." },
+]
+"Agency Authorization Playbook (Archived Legacy)" = [
+  { "playbook/agency/authorization/marketplace.md" = "Archived legacy Rev5 reference (superseded by CR26): how agencies used FedRAMP Marketplace designations to find cloud services and assessors." },
+  { "playbook/agency/authorization/sponsoring.md" = "Archived legacy Rev5 reference (superseded by CR26): how agencies partnered with cloud providers to sponsor an initial FedRAMP certification." },
+  { "playbook/agency/authorization/preparation.md" = "Archived legacy Rev5 reference (superseded by CR26): agency preparation for authorization, from readiness assessments to planning with providers." },
+  { "playbook/agency/authorization/authorization.md" = "Archived legacy Rev5 reference (superseded by CR26): how agencies reviewed independent security assessments and issued authorization decisions." },
+  { "playbook/agency/authorization/continuous-monitoring.md" = "Archived legacy Rev5 reference (superseded by CR26): how agencies shared monitoring work and reviewed the security of authorized cloud services." },
+]
+"CSP Authorization Playbook (Archived Legacy)" = [
+  { "playbook/csp/index.md" = "Archived legacy Rev5 reference (superseded by CR26): provider playbooks for getting started, preparing authorization packages and monitoring services." },
+  { "playbook/csp/authorization/getting-started.md" = "Archived legacy Rev5 reference (superseded by CR26): how cloud providers evaluated federal customer needs and decided whether to pursue FedRAMP." },
+  { "playbook/csp/authorization/agency-authorization-path.md" = "Archived legacy Rev5 reference (superseded by CR26): how providers prepared for agency authorization, completed assessments and began monitoring." },
+  { "playbook/csp/authorization/partners.md" = "Archived legacy Rev5 reference (superseded by CR26): roles of FedRAMP, sponsoring agencies and third-party assessors in provider authorization." },
+  { "playbook/csp/authorization/considerations.md" = "Archived legacy Rev5 reference (superseded by CR26): factors providers weighed when choosing agency partners, impact levels and deployment models." },
+  { "playbook/csp/authorization/what.md" = "Archived legacy Rev5 reference (superseded by CR26): the plans, assessment reports and remediation records in a provider authorization package." },
+  { "playbook/csp/authorization/roles.md" = "Archived legacy Rev5 reference (superseded by CR26): how providers and assessors divided the work of preparing and reviewing authorization packages." },
+  { "playbook/csp/authorization/ssp.md" = "Archived legacy Rev5 reference (superseded by CR26): how providers documented boundaries, data flows and controls in a System Security Plan (SSP)." },
+  { "playbook/csp/authorization/sap.md" = "Archived legacy Rev5 reference (superseded by CR26): how assessors documented test scope, methods and rules of engagement in a Security Assessment Plan (SAP)." },
+  { "playbook/csp/authorization/sar.md" = "Archived legacy Rev5 reference (superseded by CR26): how providers reviewed test results and remaining risks in a Security Assessment Report (SAR)." },
+  { "playbook/csp/authorization/poam.md" = "Archived legacy Rev5 reference (superseded by CR26): how providers tracked weaknesses and remediation in a Plan of Action and Milestones (POA&M)." },
+]
+"CSP Continuous Monitoring Playbook (Archived Legacy)" = [
+  { "playbook/csp/continuous-monitoring/intro.md" = "Archived legacy Rev5 reference (superseded by CR26): the scope of the continuous monitoring playbook and the earlier guidance it consolidated." },
+  { "playbook/csp/continuous-monitoring/overview.md" = "Archived legacy Rev5 reference (superseded by CR26): continuous monitoring activities, provider and agency roles, and monthly reporting practices." },
+  { "playbook/csp/continuous-monitoring/vulnerability-scanning.md" = "Archived legacy Rev5 reference (superseded by CR26): provider scanning practices for systems and containers, sampling methods and monthly reports." },
+  { "playbook/csp/continuous-monitoring/annual-assessment.md" = "Archived legacy Rev5 reference (superseded by CR26): how providers and assessors scheduled annual assessments, selected controls and updated evidence." },
+  { "playbook/csp/continuous-monitoring/significant-changes.md" = "Archived legacy Rev5 reference (superseded by CR26): how providers classified, assessed and submitted significant system changes for agency review." },
+  { "playbook/csp/continuous-monitoring/incident-communication.md" = "Archived legacy Rev5 reference (superseded by CR26): how providers reported security incidents to agencies and responded to emergency directives." },
+  { "playbook/csp/continuous-monitoring/collaborative-monitoring.md" = "Archived legacy Rev5 reference (superseded by CR26): how providers and agencies drafted shared monitoring charters and held monthly reviews." },
+  { "playbook/csp/continuous-monitoring/performance-management.md" = "Archived legacy Rev5 reference (superseded by CR26): how agencies and FedRAMP escalated monitoring deficiencies and reviewed corrective actions." },
+]

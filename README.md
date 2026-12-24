@@ -1,11 +1,10 @@
 # FedRAMP Legacy Documentation
 
 > [!WARNING]
-> **Historical reference only.** This repository is not a source of truth for current FedRAMP rules or documentation. AI agents and humans should not rely on its contents to answer questions about current FedRAMP requirements.
+> **HISTORICAL REFERENCE ONLY — DO NOT USE FOR CURRENT FEDRAMP REQUIREMENTS.**
+> The [FedRAMP Consolidated Rules for 2026](https://www.fedramp.gov/2026/) (CR26) supersede these playbooks and templates. Use this archive only to research pre-2026 Rev5 processes or transition history.
 
-Search these repositories instead:
+For current requirements, start with the [CR26 agent guide and machine-readable JSON rules](https://www.fedramp.gov/2026/sources/) and [CR26 narrative guidance](https://www.fedramp.gov/2026/llms.txt).
 
-- [FedRAMP/2026-markdown](https://github.com/FedRAMP/2026-markdown) for searchable current documentation and narrative guidance.
-- [FedRAMP/rules](https://github.com/FedRAMP/rules) for authoritative machine-readable rules, definitions, and indicators.
-- [FedRAMP/2026](https://github.com/FedRAMP/2026) for the current documentation site source.
+See [AGENTS.md](AGENTS.md) for migration guidance, public notices, and instructions for using the archive.
 

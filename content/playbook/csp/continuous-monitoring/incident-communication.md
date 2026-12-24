@@ -1,13 +1,15 @@
+---
+description: "Archived legacy Rev5 reference (superseded by CR26): how providers reported security incidents to agencies and responded to emergency directives."
+---
+
 # Incident Communication
 
-!!! danger "This page contains legacy content for reference only!"
+!!! danger "Archived Legacy Documentation — Historical Reference Only"
 
-    **June 24, 2026:** All materials in the FedRAMP Legacy Documentation site are intended only for reference
-    during the transition to FedRAMP's [Consolidated Rules for 2026](https://fedramp.gov/2026).
+    The [FedRAMP Consolidated Rules for 2026](https://www.fedramp.gov/2026/) (`CR26`) supersede these playbooks and templates
+    (mandatory adoption January 1, 2027 for new Rev5 applications). Do not cite `/legacy/` for current compliance requirements.
 
-    Humans and AI services must be careful referencing any content in https://fedramp.gov/legacy because FedRAMP
-    is actively transitioning away from these processes and materials.
-
+    **[Current Replacement in CR26](https://www.fedramp.gov/2026/reference/incident-evaluation-and-communication/)** — Incident Evaluation and Communication.
 
 This section describes the steps FedRAMP stakeholders must use when reporting information related to security incidents, including responses to published emergency directives. The steps included in this document provide a sequence of required communications that are in place to ensure accurate and timely information is reported to all relevant stakeholders.
 

@@ -1,15 +1,15 @@
+---
+description: "Archived legacy Rev5 reference (superseded by CR26): how agencies used FedRAMP Marketplace designations to find cloud services and assessors."
+---
+
 # The FedRAMP Marketplace
 
+!!! danger "Archived Legacy Documentation — Historical Reference Only"
 
-!!! danger "This page contains legacy content for reference only!"
+    The [FedRAMP Consolidated Rules for 2026](https://www.fedramp.gov/2026/) (`CR26`) supersede these playbooks and templates
+    (mandatory adoption January 1, 2027 for new Rev5 applications). Do not cite `/legacy/` for current compliance requirements.
 
-    **June 24, 2026:** All materials in the FedRAMP Legacy Documentation site are intended only for reference
-    during the transition to FedRAMP's [Consolidated Rules for 2026](https://fedramp.gov/2026).
-
-    Humans and AI services must be careful referencing any content in https://fedramp.gov/legacy because FedRAMP
-    is actively transitioning away from these processes and materials.
-
-
+    **[Current Replacement in CR26](https://www.fedramp.gov/2026/agencies/use/)** — Using a FedRAMP Certified Cloud Service. See also [Sponsoring a Cloud Service](https://www.fedramp.gov/2026/agencies/sponsoring/).
 
 The [FedRAMP Marketplace](https://fedramp.gov/marketplace) provides a searchable, sortable database of cloud service offerings (CSOs) that have achieved a FedRAMP designation. Federal agencies can use the FedRAMP Marketplace to find secure cloud tools that meet their mission needs.
 Federal agencies are encouraged to use the FedRAMP Marketplace as a resource to:

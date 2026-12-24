@@ -1,17 +1,19 @@
+---
+description: "Archived legacy Rev5 reference (superseded by CR26): how providers prepared for agency authorization, completed assessments and began monitoring."
+---
+
 # The FedRAMP Rev5 Agency Authorization Path
 
-!!! danger "This page contains legacy content for reference only!"
+!!! danger "Archived Legacy Documentation — Historical Reference Only"
 
-    **June 24, 2026:** All materials in the FedRAMP Legacy Documentation site are intended only for reference
-    during the transition to FedRAMP's [Consolidated Rules for 2026](https://fedramp.gov/2026).
+    The [FedRAMP Consolidated Rules for 2026](https://www.fedramp.gov/2026/) (`CR26`) supersede these playbooks and templates
+    (mandatory adoption January 1, 2027 for new Rev5 applications). Do not cite `/legacy/` for current compliance requirements.
 
-    Humans and AI services must be careful referencing any content in https://fedramp.gov/legacy because FedRAMP
-    is actively transitioning away from these processes and materials.
-
+    **[Current Replacement in CR26](https://www.fedramp.gov/2026/providers/start/)** — Getting Started. See also [Rev5 Program Closeout](https://www.fedramp.gov/20x/phase4/rev5/).
 
 The section below provides an overview of the FedRAMP agency authorization path.
 This is the same as the process displayed in the
-[FedRAMP Agency Authorization Playbook](../../agency/authorization/intro/),
+[FedRAMP Agency Authorization Playbook](../../agency/authorization/preparation.md),
 but it is from the CSP's perspective. It includes additional steps that both the
 CSP and agency would complete.
 

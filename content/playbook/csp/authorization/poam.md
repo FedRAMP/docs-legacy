@@ -1,12 +1,15 @@
+---
+description: "Archived legacy Rev5 reference (superseded by CR26): how providers tracked weaknesses and remediation in a Plan of Action and Milestones (POA&M)."
+---
+
 # Plan of Action and Milestones (POA&M)
 
-!!! danger "This page contains legacy content for reference only!"
+!!! danger "Archived Legacy Documentation — Historical Reference Only"
 
-    **June 24, 2026:** All materials in the FedRAMP Legacy Documentation site are intended only for reference
-    during the transition to FedRAMP's [Consolidated Rules for 2026](https://fedramp.gov/2026).
+    The [FedRAMP Consolidated Rules for 2026](https://www.fedramp.gov/2026/) (`CR26`) supersede these playbooks and templates
+    (mandatory adoption January 1, 2027 for new Rev5 applications). Do not cite `/legacy/` for current compliance requirements.
 
-    Humans and AI services must be careful referencing any content in https://fedramp.gov/legacy because FedRAMP
-    is actively transitioning away from these processes and materials.
+    **[Current Replacement in CR26](https://www.fedramp.gov/2026/agencies/use/ongoing/poams/)** — Managing POA&Ms. See also [Security Decision Record](https://www.fedramp.gov/2026/reference/security-decision-record/).
 
 Security control CA-5 requires CSPs to develop a POA&M to document remediation plans for correcting risks (e.g., weaknesses, deficiencies, and vulnerabilities) identified during security assessments and ConMon activities.
 CSPs are required to use the _FedRAMP POA&M Template_to track and manage risks.
